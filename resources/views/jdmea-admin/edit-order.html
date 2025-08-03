@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    	<link rel="shortcut icon" href="img/favicon.png">
+    <title>Admin</title>
+
+<link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
+<link href="css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<link href="css/theme.min.css" rel="stylesheet" type="text/css">
+<link href="css/theme-responsive.min.css" rel="stylesheet" type="text/css">
+<link href="css/custom.css" rel="stylesheet" type="text/css">
+<link href="css/jquery-ui.css" rel="stylesheet" type="text/css">
+<link href="css/datepicker.css" rel="stylesheet" type="text/css">
+
+</head>
+<body id="dashboard" class="full-layout nav-right-hide nav-right-start-hide nav-top-fixed responsive clearfix" data-active="dashboard" data-smooth-scrolling="1">
+
+<div class="vd_body"> 
+
+  <!-- Header Start -->
+  <header class="header-1" id="header">
+    <div class="vd_top-menu-wrapper">
+      <div class="container ">
+      
+        <!--Header left-->
+        <div class="vd_top-nav vd_nav-width">
+          <div class="vd_panel-header">
+            <div class="logo"> <a href="dashboard.html"><img alt="" src="img/logo.png"></a> </div>
+            <div class="vd_panel-menu  hidden-sm hidden-xs" data-intro="<strong>Minimize Left Navigation</strong><br/>Toggle navigation size to medium or small size. You can set both button or one button only. See full option at documentation." data-step=1> 
+            <span class="nav-medium-button menu" data-toggle="tooltip" data-placement="bottom" data-original-title="Medium Nav Toggle" data-action="nav-left-medium"> <i class="fa fa-bars"></i> </span>
+            <span class="nav-small-button menu" data-toggle="tooltip" data-placement="bottom" data-original-title="Small Nav Toggle" data-action="nav-left-small"> <i class="fa fa-ellipsis-v"></i> </span> 
+            </div>
+            
+            <!--for mobile-->
+            <div class="vd_panel-menu left-pos visible-sm visible-xs"> 
+            	<span class="menu" data-action="toggle-navbar-left"> <i class="fa fa-ellipsis-v"></i></span>
+            </div>
+            
+            <!--for mobile-->
+            <div class="vd_panel-menu visible-sm visible-xs"> 
+            	<span class="menu visible-xs" data-action="submenu"> <i class="fa fa-bars"></i></span> 
+            </div>
+            
+          </div>
+        </div>
+        
+        <!--Header right-->
+        <div class="vd_container">
+          <div class="row">
+            <div class="col-sm-7 col-xs-12 right_position_add">
+            
+              <div class="vd_mega-menu-wrapper">
+                <div class="vd_mega-menu pull-right">
+                  <ul class="mega-ul">
+                    
+                    <!--Notification Dropdown-->
+                    <li id="top-menu-3"  class="one-icon mega-li">
+                    <a href="index.php" class="mega-link" data-action="click-trigger">
+                    	<span class="mega-icon"><i class="fa fa-bell" aria-hidden="true"></i></span> <span class="badge vd_bg-red">51</span>
+                    </a>
+                      <div class="vd_mega-menu-content  width-xs-3 width-sm-4  center-xs-3 left-sm" data-action="click-target">
+                        <div class="child-menu">
+                          <div class="title"> Notifications</div>
+                          <div class="content-list">
+                            <div  data-rel="scroll">
+                              <ul  class="list-wrapper pd-lr-10">
+                                <li>
+                                  <a href="#">
+                                  <div class="menu-icon vd_yellow"><i class="fa fa-suitcase"></i></div>
+                                  <div class="menu-text"> Someone has give you a surprise
+                                    <div class="menu-info"><span class="menu-date">12 Minutes Ago</span></div>
+                                  </div></a>
+                                </li>
+                                <li> <a href="#">
+                                  <div class="menu-icon vd_blue"><i class=" fa fa-user"></i></div>
+                                  <div class="menu-text"> Change your user profile details
+                                    <div class="menu-info"><span class="menu-date">1 Hour 20 Minutes Ago</span></div>
+                                  </div>
+                                  </a> </li>
+                                <li> <a href="#">
+                                  <div class="menu-icon vd_red"><i class=" fa fa-cogs"></i></div>
+                                  <div class="menu-text"> Your setting is updated
+                                    <div class="menu-info"><span class="menu-date">12 Days Ago</span></div>
+                                  </div>
+                                  </a> </li>
+                                <li> <a href="#">
+                                  <div class="menu-icon vd_green"><i class=" fa fa-book"></i></div>
+                                  <div class="menu-text"> Added new article
+                                    <div class="menu-info"><span class="menu-date">19 Days Ago</span></div>
+                                  </div>
+                                  </a> </li>
+                                <li> <a href="#">
+                                  <div class="menu-icon vd_green"><img alt="" src="img/avatar.jpg"></div>
+                                  <div class="menu-text"> Change Profile Pic
+                                    <div class="menu-info"><span class="menu-date">20 Days Ago</span></div>
+                                  </div>
+                                  </a> </li>
+                                <li> <a href="#">
+                                  <div class="menu-icon vd_red"><i class=" fa fa-cogs"></i></div>
+                                  <div class="menu-text"> Your setting is updated
+                                    <div class="menu-info"><span class="menu-date">12 Days Ago</span></div>
+                                  </div>
+                                  </a> </li>
+                                <li> <a href="#">
+                                  <div class="menu-icon vd_green"><i class=" fa fa-book"></i></div>
+                                  <div class="menu-text"> Added new article
+                                    <div class="menu-info"><span class="menu-date">19 Days Ago</span></div>
+                                  </div>
+                                  </a> </li>
+                              </ul>
+                            </div>
+                            <div class="closing text-center" style=""> <a href="#">See All Notifications <i class="fa fa-angle-double-right"></i></a> </div>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    
+                    <!--User Dropdown-->
+                    <li id="top-menu-profile" class="profile mega-li">
+                     <a href="#" class="mega-link" data-action="click-trigger"> 
+                     <span class="mega-image"> <img src="img/avatar.jpg" alt=""/> </span> 
+                     <span class="mega-name">Caroline <i class="fa fa-caret-down fa-fw"></i> </span> 
+                     </a>
+                      <div class="vd_mega-menu-content  width-xs-2  left-xs left-sm" data-action="click-target">
+                        <div class="child-menu">
+                          <div class="content-list content-menu">
+                            <ul class="list-wrapper pd-lr-10">
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-user"></i></div>
+                                <div class="menu-text">Email Setting</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-trophy"></i></div>
+                                <div class="menu-text">Payment Setting</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-envelope"></i></div>
+                                <div class="menu-text">S3 Setting</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-envelope"></i></div>
+                                <div class="menu-text">Products</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-user"></i></div>
+                                <div class="menu-text">Add User</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-trophy"></i></div>
+                                <div class="menu-text">Manage User</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-envelope"></i></div>
+                                <div class="menu-text">Customers</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-envelope"></i></div>
+                                <div class="menu-text">Incomplete</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-envelope"></i></div>
+                                <div class="menu-text">In Progress</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-envelope"></i></div>
+                                <div class="menu-text">Archives</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-envelope"></i></div>
+                                <div class="menu-text">Reports-1</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-envelope"></i></div>
+                                <div class="menu-text">Reports-2</div>
+                                </a> </li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-envelope"></i></div>
+                                <div class="menu-text">Reports-3</div>
+                                </a> </li>
+                              <li class="line"></li>
+                              <li> <a href="#">
+                                <div class="menu-icon"><i class=" fa fa-sign-out"></i></div>
+                                <div class="menu-text">Sign Out</div>
+                                </a> </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    
+                  </ul>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </header>
+  <!-- Header Ends -->
+  
+  <div class="content">
+    <div class="container">
+      
+      <!--Main left panel-->
+      <div class="vd_navbar vd_nav-width vd_navbar-tabs-menu vd_navbar-left"> 
+        
+        <div class="navbar-menu clearfix">
+          <!--Open all menu-->
+          <div class="vd_panel-menu hidden-xs">
+          <span data-original-title="Expand All" data-toggle="tooltip" data-placement="bottom" data-action="expand-all" class="menu" data-intro="<strong>Expand Button</strong><br/>To expand all menu on left navigation menu." data-step=4 > 
+          <i class="fa fa-sort-amount-asc"></i>
+          </span> 
+          </div>
+          <h3 class="menu-title hide-nav-medium hide-nav-small"></h3>
+          
+          <!--left panel menu-->
+         <!--left panel menu-->
+         <div class="vd_menu">
+          <ul>
+            <li><a href="dashboard.html" class=""> <span class="menu-icon"><i class="fa fa-area-chart" aria-hidden="true"></i></span><span class="menu-text">Dashboard</span></a></li>
+            <li><a href="manage-subadmin.html" class=""> <span class="menu-icon"><i class="fa fa-user-plus" aria-hidden="true"></i></span><span class="menu-text">Manage Sub-Admin</span></a></li>
+            <li><a href="manage-sales-employee.html" class=""> <span class="menu-icon"><i class="fa fa-briefcase" aria-hidden="true"></i></span><span class="menu-text">Manage Sales Employee</span></a></li>
+            <li><a href="manage-car-make.html" class=""> <span class="menu-icon"><i class="fa fa-truck" aria-hidden="true"></i></span><span class="menu-text">Manage Car Make</span></a></li>
+            <li><a href="manage-car-model.html" class=""> <span class="menu-icon"><i class="fa fa-truck" aria-hidden="true"></i></span><span class="menu-text">Manage Car Model</span></a></li>
+            <li><a href="manage-cars.html" class=""> <span class="menu-icon"><i class="fa fa-car" aria-hidden="true"></i></span><span class="menu-text">Manage Cars</span></a></li>
+            <li><a href="manage-enquiry.html" class=""> <span class="menu-icon"><i class="fa fa-question-circle" aria-hidden="true"></i></span><span class="menu-text">Manage Enquiry</span></a></li>
+            <li><a href="manage-orders.html" class="active"> <span class="menu-icon"><i class="fa fa-cube" aria-hidden="true"></i></span><span class="menu-text">Manage Orders</span></a></li>
+            <li><a href="manage-customers.html" class=""> <span class="menu-icon"><i class="fa fa-users" aria-hidden="true"></i></span><span class="menu-text">Manage Customers</span></a></li>
+            <li> <a href="javascript:void(0);"  class="" data-action="click-trigger"> <span class="menu-icon"><i class="fa fa-folder" aria-hidden="true"></i></span> 
+            <span class="menu-text">Content Management</span> <span class="menu-badge"><span class="badge vd_bg-black-30"><i class="fa fa-angle-down"></i></span></span></a>
+              <div class="child-menu"  data-action="click-target">
+                <ul>
+                  <li> <a href="content-management.html"> <span class="menu-text">Manage Blogs</span> </a> </li>
+                  <li> <a href="content-management.html"> <span class="menu-text">Content Mangement System</span> </a> </li>
+                </ul>
+              </div>
+            </li>
+            <li><a href="logout.html"  class=""> <span class="menu-icon"><i class="fa fa-sign-out"></i></span><span class="menu-text">Logout</span></a></li>
+          </ul>
+        </div>
+        <!--left panel menu ends-->
+          
+        </div>
+      </div>
+      <!--Main left panel end-->
+            
+      <!--RIGHT AREA-->
+      <div class="vd_content-wrapper for_page_min_height">
+        <div class="vd_container">
+          <div class="vd_content clearfix">
+           
+           
+            <!--Breadcrumb & min - max option-->
+            <div class="vd_head-section clearfix">
+              <div class="vd_panel-header">
+                <ul class="breadcrumb">
+                  <li><a href="dashboard.html">Home</a> </li>
+                  <li><a href="manage-subadmin.html">Manange Order</a> </li>
+                  <li class="active">Edit Order</li>
+                </ul>
+                <div class="vd_panel-menu hidden-sm hidden-xs" data-intro="<strong>Expand Control</strong><br/>To expand content page horizontally, vertically, or Both. If you just need one button just simply remove the other button code." data-step=5  data-position="left">
+                  <div data-action="remove-navbar" data-original-title="Remove Navigation Bar Toggle" data-toggle="tooltip" data-placement="bottom" class="remove-navbar-button menu"><i class="fa fa-arrows-h"></i></div>
+                  <div data-action="remove-header" data-original-title="Remove Top Menu Toggle" data-toggle="tooltip" data-placement="bottom" class="remove-header-button menu"> <i class="fa fa-arrows-v"></i> </div>
+                  <div data-action="fullscreen" data-original-title="Remove Navigation Bar and Top Menu Toggle" data-toggle="tooltip" data-placement="bottom" class="fullscreen-button menu"> <i class="glyphicon glyphicon-fullscreen"></i> </div>
+                </div>
+              </div>
+            </div>
+            <!--Breadcrumb & min - max option End-->
+            
+            <!--Page Heading-->
+            <div class="vd_title-section clearfix">
+              <div class="vd_panel-header">
+                <h1 class="heading_btn">Edit Order</h1>
+                <a href="#" class="custom_btnn">Back</a>
+              </div>
+            </div>
+            <!--Page Heading END-->
+            
+            <!--containt area-->
+            <div class="vd_content-section clearfix">
+            
+              <!--Form Type 1-->
+              <div class="panel widget light-widget">
+              <div class="panel-body">
+                <h3 class="heading_stylee">Customer Name</h3>
+                
+                <form class="form-horizontal" action="" role="" id="">
+                  
+                  <div class="form-group">
+                    <div class="col-md-4">
+                      <div class="label-wrapper">
+                        <label class="control-label">Total Price <span class="vd_red">*</span></label>
+                      </div>
+                        <input type="text" placeholder="John" class="frm_box_style" name="" id="">
+                    </div>
+                    <div class="col-md-4">
+                      <div class="label-wrapper">
+                        <label class="control-label">Paid Ampount <span class="vd_red">*</span></label>
+                      </div>
+                        <input type="text" placeholder="Doe" class="frm_box_style" name="" id="">
+                    </div>
+                    <div class="col-md-4">
+                      <div class="label-wrapper">
+                        <label class="control-label">Remaining Ampount <span class="vd_red">*</span></label>
+                      </div>
+                        <input type="text" placeholder="Doe" class="frm_box_style" name="" id="">
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <div class="col-lg-4 col-md-6">
+                      <div class="label-wrapper">
+                        <label class="control-label">Payment Method<span class="vd_red">*</span></label>
+                      </div>
+                      <select class="frm_box_style">
+                      	<option>Select option 1</option>
+                        <option>Select option 2</option>
+                        <option>Select option 3</option>
+                        <option>Select option 4</option>
+                        <option>Select option 5</option>
+                      </select>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                      <div class="label-wrapper">
+                        <label class="control-label">Bank Name<span class="vd_red">*</span></label>
+                      </div>
+                      <select class="frm_box_style">
+                      	<option>Select option 1</option>
+                        <option>Select option 2</option>
+                        <option>Select option 3</option>
+                        <option>Select option 4</option>
+                        <option>Select option 5</option>
+                      </select>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="label-wrapper">
+                        <label class="control-label">Last Date<span class="vd_red">*</span></label>
+                      </div>
+                        <input type="text" placeholder="Date" class="frm_box_style calander_icn  hasDatepicker" name="" id="datepicker">
+                    </div>
+                  </div>
+                  
+                  <div class="form-group">
+                    <div class="col-md-12">
+                      <div class="label-wrapper">
+                        <label class="control-label">Ask for Information</label>
+                      </div>
+                        <textarea type="text" placeholder="Description" class="text_area_style"  name="" id=""></textarea>
+                    </div>
+                  </div>
+                  
+                  <div class="form-group">
+                    <div class="col-md-12">
+                      <div class="label-wrapper">
+                        <label class="control-label">Tracking URL</label>
+                      </div>
+                        <input type="text" placeholder="Address" class="frm_box_style"  name="" id="">
+                    </div>
+                  </div>
+                  
+                  <div class="form-group">
+                  <div class="col-md-4 mgbt-xs-10">
+                  		<div class="label-wrapper">
+                        <label class="control-label">Upload Documents <span class="vd_red">*</span></label>
+                        </div>
+                  <div class="cursor-upload">
+                    <input type="file" name="file-1[]" id="file-1" class="inputfile inputfile-1" data-multiple-caption="" multiple />
+                    <label for="file-1">Click Here To Upload  <img src="img/upload.png" alt=""></label>
+                  </div>
+                  </div>
+                  </div>
+             
+                  <div class="form-group">
+                    <div class="col-md-12 mgbt-xs-5">
+                      <button class="btn vd_bg-green vd_white" type="submit" id="submit-register" name="submit-register">Save</button>
+                      <button class="btn vd_btn" type="button">Cancel</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+              </div>
+              <!--Form Type 1 END-->
+              
+            
+              
+              
+              
+            </div>
+            <!--containt Box END-->
+        
+      </div>
+    </div>
+  </div>
+	  <!--RIGHT AREA END-->
+  
+  <!-- Footer Start -->
+  <footer class="footer-1" id="footer">
+    <div class="vd_bottom ">
+      <div class="container">
+        <div class="row">
+          <div class=" col-xs-12">
+            <div class="copyright"> Copyright &copy;2022 admin.com All Rights Reserved </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Footer END --> 
+  
+</div> 
+  </div>
+
+</div>
+  
+<!--Back to top--> 
+<a id="back-top" href="#" data-action="backtop" class="vd_back-top visible"> <i class="fa  fa-angle-up"> </i> </a> 
+
+<!-- Javascript --> 
+<script type="text/javascript" src="js/jquery.js"></script> 
+<script type="text/javascript" src="js/jquery-ui.js"></script> 
+<script type="text/javascript" src="js/datepicker.js"></script> 
+<script type="text/javascript" src="js/bootstrap.min.js"></script> 
+<script type="text/javascript" src="js/breakpoints.js"></script> 
+<script type="text/javascript" src="js/theme.js"></script> 
+
+</body>
+</html>

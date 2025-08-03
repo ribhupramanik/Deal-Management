@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safurns</title>
+   <!-- Font-Awesome-Intro -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <!-- Font -->
+    <!-- <link rel="stylesheet" href="./fonts/Inter/README.txt"> -->
+   <!-- owlCss -->
+   <link rel="stylesheet" href="./css/owl.carousel.min.css">
+   <!-- bootCss -->
+   <link rel="stylesheet" href="./css/bootstrap.min.css">
+   <link rel="stylesheet" href="./css/bootstrap-reboot.css">
+   <!-- Main-css -->
+   <link href="./css/style5.css" rel="stylesheet">
+   <link href="./css/responsive5.css" rel="stylesheet">
+</head>
+<body>
+    <header id="page-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="container-fluid p-0">
+                   <a class="navbar-brand nav-logo" href="#"><img src="images/logo.png" alt="logo"></a>
+                  
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse mb-menu" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">FAQ</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">Blogs</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                         Active deals <span class="deals-dwArw"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                          <li><a class="dropdown-item" href="#">Domestic Deals</a></li>
+                          <li><a class="dropdown-item" href="#">Export Deals</a></li>
+                        </ul>
+                      </li>
+                    </ul>
+                    <!-- nav-btn -->
+                    <form class="d-flex nav-btn-r">
+                        <button class="btn btn-outline-success nav-btn1 nvbar-btn" type="submit"><span><img src="images/login-arrow.png" alt=""></span> login</button>
+                      <button class="btn btn-outline-success nav-btn2 nvbar-btn comnBtn-hver" type="submit">register</button>
+                    </form>
+                  </div>
+                </div>
+              </nav>
+        </div>
+        <!-- <div class="skewed-bg"></div> -->
+    </header>
+
+<section class="blog-banner position-relative">
+  <img src="images/contact-banner.png" alt="" class="blog-bnr-bg position-absolute">
+  <img src="images/blog-bnr-grph.png" alt="" class="blog-bnr-grph position-absolute">
+  <div class="container">
+    <div class="blog-banner-txt">
+      <h1>Contact Us</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="#">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Contact Us</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+</section>  
+
+<section class="contact-paper">
+  <div class="container">
+    <div class="row align-items-stretch">
+      <div class="col-12">
+        <p class="cont-hdr">Our friendly team would love to hear from you.</p>
+      </div>
+      <div class="col-lg-7">
+        <div class="cont-lft-ppr">
+          <form action="#">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="cont-frm">
+                  <label for="">Name</label>
+                  <input type="text" placeholder="Enter here">
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="cont-frm">
+                  <label for="">Email Address</label>
+                  <input type="email" placeholder="Enter here">
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="cont-frm">
+                  <label for="">Phone Number</label>
+                  <input type="text" placeholder="Enter here">
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="cont-frm">
+                  <label for="">Subject</label>
+                  <select name="" id="">
+                    <option value="" hidden >Select subject</option>
+                    <option value="1">Subject 1</option>
+                    <option value="2">Subject 2</option>
+                    <option value="3">Subject 3</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="cont-frm">
+                  <label for="">How can we help you?</label>
+                  <textarea name="" id="" placeholder="Enter your message here"></textarea>
+                </div>
+              </div>
+              <div class="col-12">
+                <!-- captcha -->
+                <div class="captcha">
+                  <div class="spinner">
+                      <label>
+                          <input type="checkbox" required>
+                          <!-- onclick="$(this).attr('disabled','disabled');" disabled="disabled" -->
+                          <span class="checkmark"><span>&nbsp;</span></span>
+                      </label>
+                  </div>
+                  <div class="text">I'm not a robot</div>
+                  <div class="logs">
+                      <img src="https://www.gstatic.com/recaptcha/api2/logo_48.png">
+                      <p>reCAPTCHA</p>
+                      <small>Privacy - Terms</small>
+                  </div>
+                </div>
+                <!-- captcha -->
+              </div>
+              <div class="col-12">
+                <button class="sign-btn w-fit cont-btn" type="submit">Sign up <img src="images/arrow-viewDeals.png" alt=""></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="cont-pr-rt">
+          <div class="cont-prt-top">
+            <ul class="cnt-info">
+              <li>
+                <em><svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g clip-path="url(#clip0_850_3995)">
+                  <path d="M14.7595 0.11695L0.954286 6.48863C-0.638468 7.23205 -0.10755 9.56822 1.59145 9.56822H7.43222V15.409C7.43222 17.108 9.76839 17.6392 10.5118 16.0462L16.8835 2.24095C17.4144 0.966286 16.0338 -0.4143 14.7595 0.11695Z" fill="white"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_850_3995">
+                  <rect width="17" height="17" fill="white"/>
+                  </clipPath>
+                  </defs>
+                  </svg>
+                  </em>
+                  <text>
+                    <h6>Office Address</h6>
+                    <p>Safurns trading llp, 1st floor, vishal complex, Opp sbi bank, 80 feet road, Veraval,  Gujarat - 362265</p>
+                  </text>
+              </li>
+              <li>
+                <em><svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20.1666 15.51V18.26C20.1676 18.5153 20.1153 18.768 20.013 19.0019C19.9108 19.2358 19.7608 19.4458 19.5726 19.6184C19.3845 19.791 19.1624 19.9224 18.9206 20.0042C18.6787 20.0859 18.4225 20.1163 18.1682 20.0933C15.3475 19.7868 12.638 18.823 10.2574 17.2792C8.04257 15.8718 6.16479 13.994 4.7574 11.7792C3.20821 9.38778 2.24412 6.66509 1.94323 3.83167C1.92032 3.57819 1.95045 3.3227 2.03169 3.0815C2.11293 2.84029 2.2435 2.61864 2.4151 2.43066C2.5867 2.24268 2.79555 2.09249 3.02837 1.98965C3.26119 1.88681 3.51288 1.83358 3.7674 1.83334H6.5174C6.96226 1.82896 7.39354 1.9865 7.73085 2.27658C8.06815 2.56666 8.28847 2.9695 8.35073 3.41001C8.4668 4.29007 8.68206 5.15417 8.9924 5.98584C9.11573 6.31394 9.14242 6.67051 9.06931 7.01331C8.9962 7.35612 8.82636 7.67078 8.5799 7.92001L7.41573 9.08417C8.72066 11.3791 10.6208 13.2792 12.9157 14.5842L14.0799 13.42C14.3291 13.1735 14.6438 13.0037 14.9866 12.9306C15.3294 12.8575 15.686 12.8842 16.0141 13.0075C16.8457 13.3178 17.7098 13.5331 18.5899 13.6492C19.0352 13.712 19.4419 13.9363 19.7326 14.2794C20.0233 14.6225 20.1777 15.0605 20.1666 15.51Z" fill="white" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>                  
+                  </em>
+                  <text>
+                    <h6>Contact</h6>
+                    <p><a href="tel:+9108035076109;">+91 08035076109</a></p>
+                  </text>
+              </li>
+              <li>
+                <em><svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M11.5541 22.8921C9.76429 22.8921 8.17338 22.6478 6.78134 22.1591C5.39498 21.6762 4.22452 20.9631 3.26998 20.0199C2.31543 19.0824 1.591 17.9375 1.09668 16.5853C0.602362 15.233 0.352362 13.6875 0.34668 11.9489C0.352362 10.25 0.605202 8.71878 1.1052 7.35515C1.6052 5.98583 2.33532 4.81538 3.29554 3.84378C4.25577 2.86651 5.42907 2.11651 6.81543 1.59378C8.20179 1.07106 9.7785 0.809692 11.5455 0.809692C13.2103 0.809692 14.6847 1.06253 15.9688 1.56822C17.2586 2.0739 18.3467 2.77844 19.233 3.68185C20.1251 4.57958 20.7984 5.63072 21.2529 6.83526C21.7132 8.03412 21.9433 9.33526 21.9433 10.7387C21.9433 11.7103 21.8694 12.6307 21.7217 13.5C21.574 14.3637 21.3211 15.1307 20.9632 15.8012C20.6109 16.4716 20.1308 17.0057 19.5228 17.4034C18.9149 17.7955 18.1535 18.0086 17.2387 18.0426C16.6649 18.0711 16.162 18.0171 15.7302 17.8807C15.2984 17.7444 14.949 17.5313 14.6819 17.2415C14.4205 16.9461 14.2558 16.5853 14.1876 16.1591H14.0853C13.9546 16.5 13.7075 16.8125 13.3438 17.0966C12.9859 17.375 12.5427 17.5938 12.0143 17.7529C11.4859 17.9063 10.8978 17.9688 10.2501 17.9404C9.55691 17.9063 8.91486 17.7472 8.32395 17.4631C7.73873 17.1733 7.22736 16.7699 6.78986 16.2529C6.35804 15.7301 6.02282 15.0995 5.78418 14.3608C5.54554 13.6222 5.42623 12.7841 5.42623 11.8466C5.42623 10.9319 5.55691 10.125 5.81827 9.42617C6.07963 8.72731 6.42907 8.13072 6.86657 7.6364C7.30975 7.14208 7.80975 6.75572 8.36657 6.47731C8.92338 6.19322 9.49725 6.0114 10.0882 5.93185C10.7018 5.84662 11.2785 5.85515 11.8183 5.95742C12.358 6.05969 12.8069 6.21594 13.1649 6.42617C13.5285 6.6364 13.7558 6.86651 13.8467 7.11651H13.966V6.16197H16.3438V14.2756C16.3495 14.7017 16.4518 15.0455 16.6507 15.3069C16.8552 15.5682 17.1393 15.6989 17.5029 15.6989C17.9575 15.6989 18.324 15.5199 18.6024 15.162C18.8865 14.7983 19.091 14.2415 19.216 13.4915C19.3467 12.7358 19.4092 11.7699 19.4035 10.5938C19.4092 9.62787 19.2813 8.75287 19.02 7.96878C18.7643 7.17901 18.4007 6.48583 17.9291 5.88924C17.4575 5.29265 16.8921 4.79549 16.233 4.39776C15.5796 3.99435 14.8524 3.69037 14.0512 3.48583C13.2501 3.28128 12.395 3.17901 11.4859 3.17901C10.0938 3.17901 8.86941 3.39208 7.81259 3.81822C6.75577 4.23867 5.86941 4.8381 5.1535 5.61651C4.44327 6.39492 3.90634 7.31822 3.5427 8.3864C3.18475 9.4489 3.00577 10.625 3.00577 11.9148C3.00577 13.2955 3.19327 14.5199 3.56827 15.5881C3.94895 16.6506 4.50577 17.5455 5.23873 18.2728C5.97168 19 6.87793 19.5512 7.95748 19.9262C9.0427 20.3012 10.2899 20.4887 11.699 20.4887C12.3467 20.4887 12.9802 20.4375 13.5995 20.3353C14.2188 20.233 14.7757 20.1137 15.27 19.9773C15.7643 19.8409 16.145 19.7216 16.412 19.6194L17.1365 21.7841C16.7842 21.9659 16.3069 22.1421 15.7046 22.3125C15.108 22.483 14.449 22.6222 13.7274 22.7301C13.0115 22.8381 12.287 22.8921 11.5541 22.8921ZM10.9575 15.4944C11.6791 15.4944 12.2558 15.3551 12.6876 15.0767C13.1194 14.7926 13.4291 14.3722 13.6166 13.8154C13.8041 13.2586 13.895 12.5654 13.8893 11.7358C13.8893 10.9631 13.7927 10.3296 13.5995 9.83526C13.4063 9.34094 13.0967 8.97447 12.6705 8.73583C12.2444 8.49719 11.6791 8.37787 10.9745 8.37787C10.3382 8.37787 9.79554 8.52276 9.34668 8.81253C8.9035 9.10231 8.56259 9.50287 8.32395 10.0142C8.091 10.5199 7.97452 11.0966 7.97452 11.7444C7.97452 12.3921 8.06827 13.0029 8.25577 13.5767C8.44895 14.1449 8.76145 14.608 9.19327 14.9659C9.63077 15.3182 10.2188 15.4944 10.9575 15.4944Z" fill="white"/>
+                  </svg>                                    
+                  </em>
+                  <text>
+                    <h6>Email Address</h6>
+                    <p><a href="mailto:safurns@gmail.com;">safurns@gmail.com</a>&nbsp;&nbsp;//&nbsp;&nbsp;<a href="mailto:info@safurns.in">info@safurns.in</a></p>
+                  </text>
+              </li>
+            </ul>
+            <div class="work-hrs">
+              <svg width="79" height="79" viewBox="0 0 79 79" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M39.4999 72.4167C57.6793 72.4167 72.4166 57.6794 72.4166 39.5C72.4166 21.3207 57.6793 6.58337 39.4999 6.58337C21.3205 6.58337 6.58325 21.3207 6.58325 39.5C6.58325 57.6794 21.3205 72.4167 39.4999 72.4167Z" stroke="#90BBFE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M39.5 19.75V39.5L52.6667 46.0833" stroke="#90BBFE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <h3>Working Hours</h3>
+              <h6>Monday - Friday: 8am - 7pm</h6>
+              <H6>Saturday: 9am - 1pm</H6>
+            </div>
+            <div class="cont-sos">
+              <h5>Connect with social media</h5>
+              <ul>
+                <li>
+                  <a href="#" style="background: #426BC3;"><svg width="9" height="16" viewBox="0 0 9 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.97491 0.425781H6.62948C5.59273 0.425781 4.59845 0.823618 3.86536 1.53177C3.13227 2.23993 2.72043 3.20039 2.72043 4.20187V6.46752H0.375V9.48839H2.72043V15.5301H5.84767V9.48839H8.1931L8.97491 6.46752H5.84767V4.20187C5.84767 4.00157 5.93004 3.80948 6.07665 3.66785C6.22327 3.52622 6.42213 3.44665 6.62948 3.44665H8.97491V0.425781Z" fill="white"/>
+                    </svg>
+                    </a>
+                </li>
+                <li>
+                  <a href="#" style="background: #000;">
+                    <i class="fa-brands fa-x-twitter"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" style="background:linear-gradient(207.11deg, #FCC431 9.65%, #E51C84 52.68%, #761CCA 93.21%);">
+                    <i class="fa-brands fa-instagram"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" style="background: #0077B5;">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="page-footer">
+  <div class="container-fuild">
+    <div class="row footer-rw">
+
+     <div class="col-lg-6">
+      <div class="row">
+        <div class="col-lg-8 col-md-6 col-sm-12 col-12">
+           <div class="ft-inner ft-innerOne">
+            <div class="ft-logo"><a href="#"><img src="images/ft-logo.png" alt=""></a></div>
+            <p class="ft-descrptn mb-para">safurns is a fintech platform where we bridge the gap between exporters and suppliers through streamlined bill discounting solutions. We are dedicated to enhancing the financial fluidity and accessibility for exporters and providing rewarding investment opportunities for financial backers</p>
+          <div class="ft-btnn"><a class="comnBtn-hver" href="javascript:void(0)">Read More</a></div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+         <div class="ft-inner ft-innerTwo">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="javascript:void(0)">Home</a></li>
+            <li><a href="javascript:void(0)">Login</a></li>
+            <li><a href="javascript:void(0)">Registration</a></li>
+            <li><a href="javascript:void(0)">Recent Deals</a></li>
+            <li><a href="javascript:void(0)">Close Deals</a></li>
+            <li><a href="javascript:void(0)">About</a></li>
+          </ul>
+         </div>
+        </div>
+      </div>
+     </div>
+     
+     <div class="col-lg-6">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+          <div class="ft-inner ft-innerThree">
+          
+            <ul>
+              <li><a href="javascript:void(0)">FAQ</a></li>
+              <li><a href="javascript:void(0)">Contact</a></li>
+              <li><a href="javascript:void(0)">Terms and Conditions</a></li>
+              <li><a href="javascript:void(0)">Privacy Policy</a></li>
+              <li><a href="javascript:void(0)">Refund Policy</a></li>
+              <li><a href="javascript:void(0)">Risk Disclosure</a></li>
+            </ul>
+           </div>
+        </div>
+        <div class="col-lg-8 col-md-6 col-sm-12 col-12">
+          <div class="ft-inner ft-innerFour">
+            <h4>Get In Touch</h4>
+            <ul>
+              <li>
+                <div class="loction-icn"> <img src="images/location-ft.png" alt=""> </div>
+                <div class="loction-add">Safurns trading llp,<br>
+                  1st floor, vishal complex, Opp sbi bank,<br>
+                  80 feet road, Veraval,  Gujarat - 362265</div>
+              </li>
+              <li>
+                <div class="phn-icn"><img src="images/call-ft.png" alt=""></div>
+                <a class="contact" href="javascript:void(0)">+91 08035076109</a>
+              </li>
+              <li>
+                <div class="mail-icn"><img src="images/mail-ft.png" alt=""></div>
+                <a class="mailTo" href="javascript:void(0)"><span class="mail1">safurns@gmail.com</span> <br> <span class="mail2">info@safurns.in</span></a>
+              </li>
+             
+            </ul>
+            <div class="social-group">
+              <ul>
+                <li><a class="facebook" href="javascript:void(0)"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a class="twitter" href="javascript:void(0)"><i class="fa-brands fa-x-twitter"></i></a></li>
+                <li><a class="insta" href="javascript:void(0)"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a class="linkedin" href="javascript:void(0)"><i class="fa-brands fa-linkedin-in"></i></a></li>
+              </ul>
+            </div>
+           </div>
+        </div>
+      </div>
+     </div>
+    
+    </div>
+  </div>
+ </footer> 
+ <a href="javascript:void(0)" class="back-to-top"><i class="fa-solid fa-arrow-up"></i></a>
+ <div class="copyright">
+  <span class="null"></span>
+  <div class="container-fuild">
+    <div class="copyright-left">
+      <ul>
+      <li class="mb-para">Copyright © 2025 www.safurns.in  |   All rights reserved</li>
+      </ul>
+  </div>
+    <div class="copyright-right">
+      <ul>
+        <li class="mb-para">Terms and conditions</li>
+        <li class="mb-para">Privacy policy</li>
+    </ul>
+    </div>
+  </div>
+ </div> 
+
+  
+    <!-- bootJs -->
+     <script src="./js/jquery.min.js"></script>
+     <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- owlJs -->
+     <script src="./js/owl.carousel.js"></script>
+    <!-- Main-Js -->
+     <script src="./js/main2.js"></script>
+     
+     
+
+</body>
+</html>

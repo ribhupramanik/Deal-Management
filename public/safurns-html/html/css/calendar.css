@@ -1,0 +1,167 @@
+.ui-datepicker-prev {
+
+    background: url(../images/pag-lft.png)no-repeat center !important;
+
+}
+
+
+
+.ui-datepicker-next {
+
+    background: url(../images/pag-r8.png)no-repeat center !important;
+
+}
+
+
+
+.ui-datepicker .ui-datepicker-title {
+
+    text-align: center !important;
+
+}
+
+
+
+.ui-datepicker-prev, .ui-datepicker-next {
+
+    width: 23px !important;
+
+    height: 23px !important;
+
+    background-size: 17px !important;
+
+    border: none !important;
+
+    border-radius: 100% !important;
+
+    background-color: #f2f2f2 !important;
+
+}
+
+
+
+.ui-datepicker-prev span, .ui-datepicker-next span {
+
+    display: none !important;
+
+}
+
+
+
+.ui-datepicker-prev:hover, .ui-datepicker-next:hover {
+
+    /* background-color: #35364F !important; */
+    filter: invert(1) brightness(100%);
+
+}
+
+
+
+.ui-datepicker .ui-datepicker-prev, .ui-datepicker .ui-datepicker-next {
+
+    top: 50% !important;
+
+    -webkit-transform: translateY(-50%) !important;
+
+    -moz-transform: translateY(-50%) !important;
+
+    transform: translateY(-50%) !important;
+
+}
+
+
+.ui-widget.ui-widget-content {
+    border-color: #eaeaea !important;
+    padding: 0px 0px 0px 0px;
+    background: #fff !important;
+}
+
+
+
+.ui-widget-header {
+
+    background: #fff !important;
+
+    border-color: #fff !important;
+
+}
+
+
+
+.ui-datepicker .ui-datepicker-title {
+    margin-left: 0 !important;
+    font-family: 'Mulish';
+    padding: 0 7px;
+}
+
+
+.ui-datepicker th {
+
+    color: #040F2C !important;
+
+    font-family: 'Mulish';
+
+    font-weight: 400 !important;
+
+}
+
+
+
+.ui-state-default, .ui-widget-content .ui-state-default, .ui-widget-header .ui-state-default, .ui-button, html .ui-button.ui-state-disabled:hover, html .ui-button.ui-state-disabled:active {
+
+    background: none !important;
+
+    text-align: center !important;
+
+    padding: 6px 10px;
+
+    border-color: #ececec !important;
+
+    background: #fff !important;
+
+}
+
+
+
+.ui-state-default .ui-state-active {
+
+    border: 2px solid #7C1C99  !important;
+
+    color: #7C1C99  !important;
+
+}
+
+.ui-state-default, .ui-widget-content .ui-state-default, .ui-widget-header .ui-state-default, .ui-button, html .ui-button.ui-state-disabled:hover, html .ui-button.ui-state-disabled:active {
+
+    border: 0 !important;
+
+}
+
+.ui-state-highlight, .ui-widget-content .ui-state-highlight, .ui-widget-header .ui-state-highlight {
+
+    color: #2876F1  !important;
+
+    border:0px solid transparent  !important;
+
+}
+
+
+
+.ui-datepicker td {
+
+    border: 1px solid #ececec !important;
+
+}
+
+
+
+.ui-state-active, .ui-widget-content .ui-state-active, .ui-widget-header .ui-state-active,
+
+ a.ui-button:active, .ui-button:active, .ui-button.ui-state-active:hover {
+
+    color: #2876F1  !important;
+
+    border: 1px solid #2876F1  !important;
+
+}
+
